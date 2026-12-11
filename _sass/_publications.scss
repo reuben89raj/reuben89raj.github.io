@@ -191,7 +191,9 @@
            line-height: 1;
            color: #ffd700;
            text-shadow: 0 0 6px rgba(255, 200, 0, 0.8);
-           animation: star-hop-spin 1.8s ease-in-out infinite;
+           transform-origin: 50% 55%;
+           will-change: transform;
+           animation: star-hop-spin 1.8s ease-in-out infinite !important;
          }
        }
      }
@@ -249,11 +251,5 @@
    }
    100% {
      transform: translateY(0) rotate(360deg);
-   }
- }
- 
- @media (prefers-reduced-motion: reduce) {
-   .publications ol.bibliography li .best-paper .star {
-     animation: none;
    }
  }
